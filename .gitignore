@@ -1,0 +1,8 @@
+﻿
+node_modules/
+dist/
+assets-backup/
+.env
+.env.*
+!.env.example
+*.log

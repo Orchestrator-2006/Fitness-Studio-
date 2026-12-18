@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme {
+  --color-obsidian: #101010;
+  --color-elevated: #1a1a1a;
+  --color-steel: #292929;
+  --color-chalk: #f4f4ef;
+  --color-chalk-muted: #a8a8a2;
+  --color-steel-grey: #73736e;
+  --color-volt: #b8e986;
+  --color-volt-hover: #cbef9e;
+
+  --font-display: 'Inter Tight', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-weight: 400;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  section[id] {
+    scroll-margin-top: 72px;
+  }
+
+  @media (min-width: 768px) {
+    section[id] {
+      scroll-margin-top: 96px;
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 3px;
+  }
+}
